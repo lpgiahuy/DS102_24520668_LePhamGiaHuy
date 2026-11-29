@@ -39,12 +39,18 @@ DS102.R11.CNVN.2_24520668_LePhamGiaHuy/
 │       ├── assignment-2.py                      # Bài 2: Phân loại 3 mức thành tích mùa kế tiếp qua Softmax Regression
 │       └── assignment-3.py                      # Bài 3: Hồi quy Logistic & Softmax với Scikit-learn
 │
-└── 24520668_LePhamGiaHuy_BTTH3/                 # Bài thực hành 03: Hồi quy tuyến tính (Linear Regression)
-    ├── preliminaries.ipynb                      # Cơ sở lý thuyết: OLS, tính chất BLUE, overfitting & regularization, ML/MAP
-    ├── assignments.ipynb                        # Đề bài và bài làm của bài thực hành 03 (Bài 1 - 4)
-    │
-    └── forest+fires/                            # Tập dữ liệu Forest Fires (UCI)
-        ├── forestfires.csv                      # Dữ liệu 517 vụ cháy rừng, biến mục tiêu là diện tích cháy (area)
-        └── forestfires.names                    # Mô tả các thuộc tính của tập dữ liệu
+├── 24520668_LePhamGiaHuy_BTTH3/                 # Bài thực hành 03: Hồi quy tuyến tính (Linear Regression)
+│   ├── preliminaries.ipynb                      # Cơ sở lý thuyết: OLS, tính chất BLUE, overfitting & regularization, ML/MAP
+│   ├── assignments.ipynb                        # Đề bài và bài làm của bài thực hành 03 (Bài 1 - 4)
+│   │
+│   └── forest+fires/                            # Tập dữ liệu Forest Fires (UCI)
+│       ├── forestfires.csv                      # Dữ liệu 517 vụ cháy rừng, biến mục tiêu là diện tích cháy (area)
+│       └── forestfires.names                    # Mô tả các thuộc tính của tập dữ liệu
+│
+└── 24520668_LePhamGiaHuy_BTTH4/                 # Bài thực hành 04: Support Vector Machine (SVM)
+    ├── preliminaries.ipynb                      # Cơ sở lý thuyết: kernel, SVM, dạng đối ngẫu, soft margin, hinge loss
+    ├── lagrange-KTT-multiplier.ipynb            # Nhân tử Lagrange và điều kiện KKT
+    ├── SMO.ipynb                                # Thuật toán SMO cho hard-margin và soft-margin SVM
+    └── assignments.ipynb                        # Đề bài và bài làm của bài thực hành 04
 ```
 
