@@ -47,10 +47,16 @@ DS102.R11.CNVN.2_24520668_LePhamGiaHuy/
 │       ├── forestfires.csv                      # Dữ liệu 517 vụ cháy rừng, biến mục tiêu là diện tích cháy (area)
 │       └── forestfires.names                    # Mô tả các thuộc tính của tập dữ liệu
 │
-└── 24520668_LePhamGiaHuy_BTTH4/                 # Bài thực hành 04: Support Vector Machine (SVM)
-    ├── preliminaries.ipynb                      # Cơ sở lý thuyết: kernel, SVM, dạng đối ngẫu, soft margin, hinge loss
-    ├── lagrange-KTT-multiplier.ipynb            # Nhân tử Lagrange và điều kiện KKT
-    ├── SMO.ipynb                                # Thuật toán SMO cho hard-margin và soft-margin SVM
-    └── assignments.ipynb                        # Đề bài và bài làm của bài thực hành 04
+├── 24520668_LePhamGiaHuy_BTTH4/                 # Bài thực hành 04: Support Vector Machine (SVM)
+│   ├── preliminaries.ipynb                      # Cơ sở lý thuyết: kernel, SVM, dạng đối ngẫu, soft margin, hinge loss
+│   ├── lagrange-KTT-multiplier.ipynb            # Nhân tử Lagrange và điều kiện KKT
+│   ├── SMO.ipynb                                # Thuật toán SMO cho hard-margin và soft-margin SVM
+│   └── assignments.ipynb                        # Đề bài và bài làm của bài thực hành 04
+│
+└── 24520668_LePhamGiaHuy_BTTH5/                 # Bài thực hành 05: Phân cụm (K-Means & Gaussian Mixture Model)
+    ├── preliminaries.ipynb                      # Cơ sở lý thuyết: K-means, hàm mục tiêu J, thuật toán EM, Gaussian Mixture
+    └── assignments.ipynb                        # Đề bài và bài làm của bài thực hành 05
+                                                 #   - K-Means (NumPy): 3 bài, kèm nhận xét về khởi tạo tâm, kích thước cụm, hiệp phương sai
+                                                 #   - GMM (NumPy, huấn luyện bằng EM): phân cụm dữ liệu giả và lọc nền ảnh
 ```
 
